@@ -1,0 +1,12 @@
+weight = float(input("შეიყვანეთ წონა (კგ): "))
+height = float(input("შეიყვანეთ სიმაღლე (მ): "))
+
+bmi = weight / (height ** 2)
+print(f"თქვენი BMI არის: {bmi:.2f}")
+
+if bmi < 19:
+    print("underweight")
+elif bmi <= 25:
+    print("normalweight")
+else:
+    print("overweight")

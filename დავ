@@ -1,0 +1,14 @@
+a = float(input("შეიყვანეთ პირველი რიცხვი: "))
+b = float(input("შეიყვანეთ მეორე რიცხვი: "))
+c = float(input("შეიყვანეთ მესამე რიცხვი: "))
+
+if a == b or a == c or b == c:
+    print("გთხოვთ, შეიყვანოთ განსხვავებული რიცხვები!")
+else:
+    if a > b and a > c:
+        largest = a
+    elif b > a and b > c:
+        largest = b
+    else:
+        largest = c
+    print(f"ყველაზე დიდი რიცხვია: {largest}")
